@@ -1,30 +1,30 @@
 class Dotplan < Formula
   desc "Plain-text Carmack-style .plan CLI and read-only SSH server"
   homepage "https://dotplan.sh"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/iJustinCabral/dotplan/releases/download/v#{version}/dotplan-macos-aarch64.tar.gz"
-      sha256 "9eb1f5f9057aa5b444517359ae5a089bc76f5eb1aa2bfa2aaed40b4153d48642"
+      sha256 "35a5006b2bed134b07d2d8eb35b3bbe9e36e20633c6789133113a3afbcb7daf1"
     end
 
     on_intel do
       url "https://github.com/iJustinCabral/dotplan/releases/download/v#{version}/dotplan-macos-x86_64.tar.gz"
-      sha256 "a8cdf6609178f69e83282068a7a0e5ee1d4695caff83a3f4933d87cfc6b988f2"
+      sha256 "4b045aa913165097474a3d52d9d83d09642169464b3939693540dc7aa96e0063"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/iJustinCabral/dotplan/releases/download/v#{version}/dotplan-linux-aarch64.tar.gz"
-      sha256 "76aa5dc80c1d7e72b240580c834ff45f5f7688470a28e69ae75b7456a1857f12"
+      sha256 "a0bf95e539c1f90b56d41e51908efc61d0530b97b5a6cfd5017e4b1171c0e391"
     end
 
     on_intel do
       url "https://github.com/iJustinCabral/dotplan/releases/download/v#{version}/dotplan-linux-x86_64.tar.gz"
-      sha256 "bd1530696d8babdac63aeaaaab3018ed1df820682fe9e95b60eceabfd9d740aa"
+      sha256 "8f56227912053496cdc7df3e82091cc0887a07ce808ff5a40190862bccf7a7c4"
     end
   end
 
